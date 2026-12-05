@@ -13,7 +13,7 @@ body {
 }
 
 h1 {
-  color: #ffe9a8;
+  color: #0c0e0e;
   /*
     SOLUTION (Issue 2: heading is too light to read)
     Problem:  #ffe9a8 is pale yellow, almost invisible on a white card.
@@ -25,7 +25,7 @@ h1 {
 
 .button {
   display: inline-block;
-  background-color: #d73a4a;
+  background-color: #1ec54a;
   /*
     SOLUTION (Issue 3: button should be green, not red)
     Problem:  #d73a4a is red, but the button should be green.
